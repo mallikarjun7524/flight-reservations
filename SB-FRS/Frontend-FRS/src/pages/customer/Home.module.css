@@ -1,0 +1,238 @@
+.homeContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Hero Section with Glassmorphism --- */
+.heroSection {
+  flex: 1;
+  min-height: 80vh;
+  background-image: url('/images/hero_bg.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 8rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.4), rgba(0,0,0,0.1));
+}
+
+.heroContent {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+.heroContent h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.heroContent p {
+  font-size: 1.5rem;
+  color: #f8fafc;
+  margin-bottom: 3rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.searchBox {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.searchInputs {
+  display: flex;
+  flex: 1;
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 0 1rem;
+  position: relative;
+}
+
+.divider {
+  width: 1px;
+  background-color: var(--border);
+}
+
+.searchBtn {
+  white-space: nowrap;
+  padding: 0 2.5rem;
+  height: 54px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.4);
+}
+
+/* --- Features Section --- */
+.featuresSection {
+  padding: 6rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+
+.sectionSubtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 4rem;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featureCard {
+  padding: 2rem;
+  background-color: var(--bg-color);
+  border-radius: var(--radius-lg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.featureIconWrapper {
+  width: 64px;
+  height: 64px;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem auto;
+}
+
+.featureCard h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.featureCard p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* --- Destinations Section --- */
+.destinationsSection {
+  padding: 6rem 2rem;
+  background-color: var(--bg-color);
+  text-align: center;
+}
+
+.destGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.destCard {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  height: 350px;
+}
+
+.destImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.destCard:hover .destImage {
+  transform: scale(1.08);
+}
+
+.destOverlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  padding: 2rem 1.5rem;
+  text-align: left;
+  color: #fff;
+  transition: padding-bottom 0.3s ease;
+}
+
+.destCard:hover .destOverlay {
+  padding-bottom: 2.5rem;
+}
+
+.destOverlay h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.destOverlay p {
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 { font-size: 3rem; }
+  .heroContent p { font-size: 1.25rem; }
+  .searchBox { flex-direction: column; background: rgba(255,255,255,0.95); }
+  .searchInputs { flex-direction: column; width: 100%; }
+  .inputGroup { padding: 0.5rem 1rem; }
+  .divider { width: 100%; height: 1px; }
+  .searchBtn { width: 100%; }
+}

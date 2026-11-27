@@ -1,0 +1,83 @@
+.container {
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  min-height: calc(100vh - 80px);
+}
+
+.walletCard {
+  text-align: center;
+  padding: 3rem !important;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.iconWrapper {
+  width: 64px;
+  height: 64px;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header h2 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: var(--text-main);
+}
+
+.balanceSection {
+  background-color: var(--bg-color);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 3rem;
+  border: 1px solid var(--border);
+}
+
+.balanceLabel {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.balanceAmount {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.addMoneyForm {
+  text-align: left;
+}
+
+.addMoneyForm h3 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+
+.inputGroup {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.amountInput {
+  flex: 1;
+}
+
+.loader {
+  text-align: center;
+  padding: 4rem;
+  color: var(--text-muted);
+}
